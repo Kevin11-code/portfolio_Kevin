@@ -7,7 +7,6 @@ import Experience from "./Experience";
 import Works from "./Works";
 import Recognition from "./Recognition";
 import Contact from "./Contact";
-import CanvasLoader from "./Loader";
 
 
 export {
@@ -19,7 +18,6 @@ export {
   Works,
   Recognition,
   Contact,
-  CanvasLoader,
   EarthCanvas,
   ComputersCanvas,
   StarsCanvas
