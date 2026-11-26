@@ -30,9 +30,14 @@ import arcon from "./company/arcon.jpg";
 import graphity from "./company/graphity.png";
 import venq from "./company/venq.jpg";
 
-import carrent from "./carrent.png";
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
+import cover_kestra from "./projects/kestra.jpg";
+import cover_reportcontest from "./projects/reportcontest.jpg";
+import cover_filepilot from "./projects/filepilot.jpg";
+import cover_chatai from "./projects/chatai.jpg";
+import cover_validize from "./projects/validize.jpg";
+import cover_decentsupply from "./projects/decentsupply.jpg";
+import cover_expensetracker from "./projects/expensetracker.jpg";
+import cover_khp from "./projects/khp.jpg";
 
 export {
   logo,
@@ -61,9 +66,14 @@ export {
   arcon,
   graphity,
   venq,
-  carrent,
-  jobit,
-  tripguide,
+  cover_kestra,
+  cover_reportcontest,
+  cover_filepilot,
+  cover_chatai,
+  cover_validize,
+  cover_decentsupply,
+  cover_expensetracker,
+  cover_khp,
   python,
   linux,
   bash

@@ -28,12 +28,10 @@ const ProjectCard = ({
       >
         <div className="relative w-full h-[230px]">
           <img
-            src={hosted_link ? `${hosted_link}/preview.png` : image}
-            alt="project_image"
+            src={image}
+            alt={`${name} cover`}
+            loading="lazy"
             className="w-full h-full object-cover rounded-2xl"
-            onError={(e) => {
-              e.target.src = image; // Fallback to default image if hosted image fails
-            }}
           />
 
           <div className="absolute inset-0 flex justify-end m-3 card-img_hover gap-2">
