@@ -50,6 +50,7 @@ const ProjectCard = ({
                 />
               </div>
             )}
+            {source_code_link && (
             <div
               onClick={() => window.open(source_code_link, "_blank")}
               className="black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer hover:scale-110 transition-transform"
@@ -61,6 +62,7 @@ const ProjectCard = ({
                 className="w-1/2 h-1/2 object-contain"
               />
             </div>
+            )}
           </div>
         </div>
 

@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 import { styles } from "../styles";
+import { tagline } from "../constants";
 import { ComputersCanvas } from "./canvas";
 
 const Hero = () => {
@@ -23,7 +24,7 @@ const Hero = () => {
             interfaces and web applications
           </p> */}
           <p className={`${styles.heroSubText} mt-2 md:mb-2 text-white-100`}>
-            Developer by Role. Problem Solver by Habit. Linux is Home. <br className="sm:block hidden" />
+            {tagline}
           </p>
         </div>
       </div>

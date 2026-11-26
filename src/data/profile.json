@@ -1,0 +1,180 @@
+{
+  "_meta": {
+    "source": "Public subset of Kevin's Master Resume. Edited by the record-work skill; only reviewed, public-safe content belongs here (see record-work skill allowlist).",
+    "synced_from_master": "2026-11-27"
+  },
+  "tagline": "Developer by Role. Problem Solver by Habit. Linux is Home.",
+  "about": "Software developer with 2+ years at ARCON building enterprise Linux clients, secure authentication tooling and C#/.NET APIs for Privileged Access Management products used by 40+ enterprises. I work mostly in Python and Linux, also ship in C++, Rust, Java and TypeScript, and use agentic AI tools (Claude Code, Codex, Antigravity) in day-to-day engineering. Published researcher in cybersecurity and encryption, open-source contributor to Kestra, and always up for a conversation about Linux internals, system design or developer tooling.",
+  "services": [
+    { "title": "Software Developer", "icon": "web" },
+    { "title": "Linux Platform Engineer", "icon": "mobile" },
+    { "title": "Python Developer", "icon": "backend" },
+    { "title": "Problem Solver", "icon": "creator" }
+  ],
+  "technologies": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Bash", "icon": "bash" },
+    { "name": "C++", "icon": "cpp" },
+    { "name": "Java", "icon": "java" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React JS", "icon": "reactjs" },
+    { "name": "Next JS", "icon": "nextjs" },
+    { "name": "Node JS", "icon": "nodejs" },
+    { "name": "Tailwind CSS", "icon": "tailwind" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Git", "icon": "git" },
+    { "name": "HTML 5", "icon": "html" },
+    { "name": "CSS 3", "icon": "css" }
+  ],
+  "experiences": [
+    {
+      "title": "Frontend Developer Intern",
+      "company_name": "Graphity",
+      "icon": "graphity",
+      "iconBg": "#fffEf6",
+      "date": "Feb 2023 - Mar 2023",
+      "points": [
+        "Built responsive Next.js and Tailwind CSS pages for a metaverse platform, integrating 3D models while keeping rendering smooth.",
+        "Recreated Graphity's website pages to new designs with a team of interns.",
+        "Led the intern team and coordinated the work of two other interns, including code reviews."
+      ]
+    },
+    {
+      "title": "Full Stack Developer Intern",
+      "company_name": "VENQ",
+      "icon": "venq",
+      "iconBg": "#E6DEDD",
+      "date": "May 2023 - Jun 2023",
+      "points": [
+        "Built PostPal, a platform for hiring influencers, end to end with Next.js, Express.js, MongoDB, NextAuth.js and Tailwind CSS.",
+        "Built the Fullcover club-ticketing backend with Node.js, Express.js, MongoDB and NextAuth.js authentication.",
+        "Integrated and tested the SabPaisa payment gateway with its engineering team for secure online ticket purchases."
+      ]
+    },
+    {
+      "title": "Software Developer",
+      "company_name": "ARCON",
+      "icon": "arcon",
+      "iconBg": "#383E56",
+      "date": "Jul 2024 - Present",
+      "points": [
+        "Own the Linux client stack for ARCON PAM and ARCON CI across 5 distributions (Ubuntu, SUSE, Rocky Linux, RHEL, CentOS), serving 40+ enterprise customers.",
+        "Rewrote a 7-year-old, ~8,000-line C++ application launcher and screen-capture codebase in Python, improving maintainability and onboarding.",
+        "Develop C#/.NET microservice APIs; stopped an encryption library from loading repeatedly, cutting observed initial-launch waits from ~10-12 s to ~1-2 s.",
+        "Built SSO workflows for PuTTY (SSH), FileZilla (SFTP), xfreerdp (RDP) and DBeaver, and own the PAM-authenticated CLI proxy (pycli) used with MobaXterm and SecureCRT.",
+        "Led the team that built FilePilot, a hackathon-winning SFTP client; single-handedly integrated it into ARCON PAM and ARCON CI, still maintain it, and moved its SFTP core to Rust for memory safety.",
+        "Set up a Git-based pipeline that builds DEB/RPM packages and publishes them for customer download.",
+        "Built a Jira AI agent in Atlassian Rovo Studio that fills RCA, test-case and resolution fields when tickets move to Audit.",
+        "Write NUnit and pytest tests and run authentication and database integration testing."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Kestra Alibaba Cloud Plugin",
+      "description": "Merged open-source contribution: native MaxCompute and Simple Log Service tasks and stateful triggers for the Kestra orchestrator, with remote query cancellation, batched log ingestion and WireMock-backed tests.",
+      "tags": [
+        { "name": "java", "color": "blue-text-gradient" },
+        { "name": "open-source", "color": "green-text-gradient" },
+        { "name": "alibaba-cloud", "color": "pink-text-gradient" }
+      ],
+      "image": "jobit",
+      "source_code_link": "https://github.com/kestra-io/plugin-alibaba/pull/9",
+      "hosted_link": ""
+    },
+    {
+      "name": "ReportContest",
+      "description": "Offline, LAN-only contest platform with live WebSocket telemetry, anti-paste proctoring and blind-judging exports; used at Podar College's FINAAC report-writing contest and load-tested with 100+ simulated participants.",
+      "tags": [
+        { "name": "nodejs", "color": "blue-text-gradient" },
+        { "name": "sqlite", "color": "green-text-gradient" },
+        { "name": "websockets", "color": "pink-text-gradient" }
+      ],
+      "image": "tripguide",
+      "source_code_link": "https://github.com/Kevin11-code/ReportContest",
+      "hosted_link": ""
+    },
+    {
+      "name": "FilePilot",
+      "description": "Cross-platform SFTP client with GUI and CLI, resumable chunked transfers, server-to-server transfers, system-keyring credentials and a Rust core. Hackathon winner, now part of ARCON's product suite.",
+      "tags": [
+        { "name": "python", "color": "blue-text-gradient" },
+        { "name": "rust", "color": "green-text-gradient" },
+        { "name": "pyqt5", "color": "pink-text-gradient" }
+      ],
+      "image": "carrent",
+      "source_code_link": "https://github.com/Kevin11-code/filepilot",
+      "hosted_link": "https://filepilot.vercel.app/"
+    },
+    {
+      "name": "ChatAI",
+      "description": "Chat application for talking to an AI model through the Gemini API, with a real-time Firebase backend.",
+      "tags": [
+        { "name": "nextjs", "color": "blue-text-gradient" },
+        { "name": "typescript", "color": "green-text-gradient" },
+        { "name": "gemini", "color": "pink-text-gradient" }
+      ],
+      "image": "jobit",
+      "source_code_link": "https://github.com/Kevin11-code/chatai",
+      "hosted_link": "https://chatgpt-clone-ten-rust.vercel.app/"
+    },
+    {
+      "name": "Validize",
+      "description": "Employee validation platform combining facial recognition, OCR-based Aadhaar and PAN verification and a flagging dashboard in one workflow.",
+      "tags": [
+        { "name": "nextjs", "color": "blue-text-gradient" },
+        { "name": "mongodb", "color": "green-text-gradient" },
+        { "name": "ocr", "color": "pink-text-gradient" }
+      ],
+      "image": "tripguide",
+      "source_code_link": "",
+      "hosted_link": "https://drive.google.com/file/d/1homf-DtsR835nnstVKPPIz98UcNsoC5B/view?usp=drivesdk"
+    },
+    {
+      "name": "DecentSupply.",
+      "description": "Blockchain-based supply-chain tracker; built the React and Material UI frontend that talks to Solidity smart contracts.",
+      "tags": [
+        { "name": "ethereum", "color": "blue-text-gradient" },
+        { "name": "material-ui", "color": "green-text-gradient" },
+        { "name": "javascript", "color": "pink-text-gradient" }
+      ],
+      "image": "tripguide",
+      "source_code_link": "",
+      "hosted_link": "https://www.loom.com/share/81b336826b444783a30f4e0ad88ae258"
+    },
+    {
+      "name": "ExpenseTracker",
+      "description": "Personal finance app for tracking expenses, setting budgets and analysing spending, backed by Supabase.",
+      "tags": [
+        { "name": "reactjs", "color": "blue-text-gradient" },
+        { "name": "supabase", "color": "green-text-gradient" },
+        { "name": "typescript", "color": "pink-text-gradient" }
+      ],
+      "image": "tripguide",
+      "source_code_link": "https://github.com/Kevin11-code/expense-flow-analyzer-pro",
+      "hosted_link": ""
+    },
+    {
+      "name": "KHP Inventory Management System",
+      "description": "Inventory system with stock tracking, category management and automated stock monitoring on Supabase.",
+      "tags": [
+        { "name": "reactjs", "color": "blue-text-gradient" },
+        { "name": "supabase", "color": "green-text-gradient" },
+        { "name": "typescript", "color": "pink-text-gradient" }
+      ],
+      "image": "tripguide",
+      "source_code_link": "https://github.com/Kevin11-code/inventory-khp",
+      "hosted_link": ""
+    }
+  ],
+  "recognition": [
+    { "kind": "Award", "title": "Excellence in Action award", "org": "ARCON", "detail": "After 8 months, for resolving long-standing Ubuntu and SUSE Linux support issues for key enterprise customers." },
+    { "kind": "Award", "title": "3x Certificate of Merit", "org": "ARCON", "detail": "Recognised at 3 of 4 company townhalls for Linux client fixes, key-based authentication in PuTTY and FileZilla, and independent ownership of Linux platform work." },
+    { "kind": "Award", "title": "1st place, internal coding hackathon", "org": "ARCON", "detail": "Led the team that built FilePilot, later integrated into ARCON's products." },
+    { "kind": "Publication", "title": "Cryptonate: Crypto-Jacking Web Extension", "org": "Springer, CIPR 2023", "detail": "ML browser extension that detects crypto-jacking sites from CPU and network signals (98.7% accuracy).", "link": "https://doi.org/10.1007/978-981-99-3734-9_29" },
+    { "kind": "Publication", "title": "Enhanced image encryption using AES with CBC mode", "org": "Springer, Iran Journal of Computer Science, 2024", "detail": "AES-CBC image encryption with high entropy and resistance to statistical attacks.", "link": "https://doi.org/10.1007/s42044-024-00191-y" },
+    { "kind": "Open source", "title": "Kestra plugin-alibaba #9 (merged)", "org": "Kestra, Oct 2026", "detail": "First open-source PR: MaxCompute and SLS tasks and triggers; 23 files, +2,173 lines.", "link": "https://github.com/kestra-io/plugin-alibaba/pull/9" }
+  ]
+}
