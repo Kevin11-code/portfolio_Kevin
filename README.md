@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://portfolio-kevin-gamma.vercel.app/" target="_blank">
-    <img src="src/assets/banner.png" alt="Kevin Haria - 3D developer portfolio" />
+    <img src="docs/screenshot-hero.png" alt="Screenshot of the portfolio hero: Hi, I'm Kevin, with a 3D desk setup" />
   </a>
 
   <h3>Kevin Haria — Developer Portfolio</h3>
